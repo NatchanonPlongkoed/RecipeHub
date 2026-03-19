@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeUp {
+  animation: fadeUp 0.5s ease both;
+}
+
+.card-1 { animation-delay: 0.05s; }
+.card-2 { animation-delay: 0.15s; }
+.card-3 { animation-delay: 0.25s; }
+.card-4 { animation-delay: 0.35s; }
+.card-5 { animation-delay: 0.45s; }
